@@ -44,3 +44,7 @@ if settings.DEBUG:
 urlpatterns += [
     re_path(r'^media-store/(?P<path>.*)$', serve, {'document_root': settings.MEDIA_ROOT}),
 ]
+
+urlpatterns += [
+    re_path(r'^media-store/(?P<path>.*)$', serve, {'document_root': settings.MEDIA_ROOT}),
+]
