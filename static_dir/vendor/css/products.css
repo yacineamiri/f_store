@@ -1,0 +1,43 @@
+body {
+    padding-top: 56px;
+}
+
+.pag {
+    border: 1px solid #0056b3;
+}
+
+.no_goods {
+    margin: 40px auto;
+}
+
+/* Animation for product added to cart */
+@keyframes addedToCart {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.1);
+        opacity: 0.5;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.product-added {
+    animation: addedToCart 0.5s forwards;
+}
+
+
+.cat-selected {
+    background-color: #f8f9fa; /* Light gray background */
+    color: #343a40; /* Dark text */
+    font-weight: bold; /* Bold text */
+    border-left: 4px solid #007bff; /* Blue left border */
+    padding-left: 12px; /* Extra left padding */
+    pointer-events: none; /* Make it non-clickable */
+    cursor: default; /* Change cursor to default */
+}
+

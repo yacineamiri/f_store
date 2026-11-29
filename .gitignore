@@ -1,0 +1,10 @@
+/.idea/
+/venv/
+/archive.tar.gz
+/.env
+/stripe
+
+/db.sqlite3
+/staticfiles/
+__pycache__/
+*.pyc
